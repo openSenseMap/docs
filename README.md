@@ -27,3 +27,19 @@ Generates the static site into the `build` directory.
 ## Adding documentation
 
 Add Markdown/MDX files to the `docs/` folder. The sidebar is generated automatically from the folder structure.
+
+## Translations (de / en)
+
+German (`de`) is the default language, English (`en`) is served under `/en/`.
+
+- German docs: `docs/`
+- English docs: `i18n/en/docusaurus-plugin-content-docs/current/` (same file names as in `docs/`)
+- English UI strings (navbar, footer, homepage): `i18n/en/**/*.json`
+
+The dev server only serves one language at a time. To preview English:
+
+```bash
+npm run start -- --locale en
+```
+
+After adding new `<Translate>` strings or navbar/footer items, run `npm run write-translations -- --locale en` and translate the new entries.

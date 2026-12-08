@@ -1,42 +1,55 @@
-import {themes as prismThemes} from 'prism-react-renderer';
-import type {Config} from '@docusaurus/types';
-import type * as Preset from '@docusaurus/preset-classic';
+import { themes as prismThemes } from "prism-react-renderer";
+import type { Config } from "@docusaurus/types";
+import type * as Preset from "@docusaurus/preset-classic";
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
+const isEnglish = process.env.DOCUSAURUS_CURRENT_LOCALE === "en";
+const baseUrl = "/docs/";
+
 const config: Config = {
-  title: 'openSenseMap Docs',
-  tagline: 'Documentation for the openSenseMap – the open platform for environmental sensor data',
-  favicon: 'img/favicon.svg',
+  title: "openSenseMap Docs",
+  tagline: isEnglish
+    ? "Documentation for the openSenseMap – the open platform for environmental sensor data"
+    : "Dokumentation der openSenseMap – der offenen Plattform für Umweltsensordaten",
+  favicon: "img/favicon.svg",
 
   future: {
     v4: true,
   },
 
-  url: 'https://docs.opensensemap.org',
-  baseUrl: '/',
+  // GitHub Pages: https://opensensemap.github.io/docs/
+  // For a custom domain, set url to it, baseUrl to "/" and add static/CNAME.
+  url: "https://opensensemap.github.io",
+  baseUrl,
+  trailingSlash: false,
 
-  organizationName: 'openSenseMap',
-  projectName: 'docs',
+  organizationName: "openSenseMap",
+  projectName: "docs",
 
-  onBrokenLinks: 'throw',
+  onBrokenLinks: "throw",
 
   i18n: {
-    defaultLocale: 'en',
-    locales: ['en'],
+    defaultLocale: "de",
+    locales: ["de", "en"],
+    localeConfigs: {
+      de: { label: "Deutsch", htmlLang: "de-DE" },
+      en: { label: "English", htmlLang: "en-US" },
+    },
   },
 
   presets: [
     [
-      'classic',
+      "classic",
       {
         docs: {
-          sidebarPath: './sidebars.ts',
-          editUrl: 'https://github.com/openSenseMap/docs/tree/main/',
+          sidebarPath: "./sidebars.ts",
+          editUrl: "https://github.com/openSenseMap/docs/tree/main/",
+          editLocalizedFiles: true,
         },
         blog: false,
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: "./src/css/custom.css",
         },
       } satisfies Preset.Options,
     ],
@@ -47,66 +60,73 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'openSenseMap',
+      title: "openSenseMap",
       logo: {
-        alt: 'openSenseMap Logo',
-        src: 'img/logo.svg',
+        alt: "openSenseMap Logo",
+        src: "img/logo.svg",
       },
       items: [
         {
-          type: 'docSidebar',
-          sidebarId: 'docsSidebar',
-          position: 'left',
-          label: 'Docs',
+          type: "docSidebar",
+          sidebarId: "docsSidebar",
+          position: "left",
+          label: "Docs",
         },
         {
-          href: 'https://opensensemap.org',
-          label: 'openSenseMap',
-          position: 'right',
+          href: "https://opensensemap.org",
+          label: "openSenseMap",
+          position: "right",
         },
         {
-          href: 'https://github.com/openSenseMap',
-          label: 'GitHub',
-          position: 'right',
+          href: "https://github.com/openSenseMap",
+          label: "GitHub",
+          position: "right",
+        },
+        {
+          type: "localeDropdown",
+          position: "right",
         },
       ],
     },
     footer: {
-      style: 'dark',
+      style: "dark",
       links: [
         {
-          title: 'Docs',
+          title: "Docs",
           items: [
             {
-              label: 'Introduction',
-              to: '/docs/intro',
+              label: "Einführung",
+              // Full path incl. locale: "/docs/..." would be mistaken for the baseUrl
+              to: `${baseUrl}${isEnglish ? "en/" : ""}docs/intro`,
             },
           ],
         },
         {
-          title: 'openSenseMap',
+          title: "openSenseMap",
           items: [
             {
-              label: 'Map',
-              href: 'https://opensensemap.org',
+              label: "Karte",
+              href: "https://opensensemap.org",
             },
             {
-              label: 'API',
-              href: 'https://api.opensensemap.org',
+              label: "API",
+              href: "https://api.opensensemap.org",
             },
           ],
         },
         {
-          title: 'More',
+          title: "Mehr",
           items: [
             {
-              label: 'GitHub',
-              href: 'https://github.com/openSenseMap',
+              label: "GitHub",
+              href: "https://github.com/openSenseMap",
             },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} openSenseMap. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} openSenseMap. ${
+        isEnglish ? "Built with Docusaurus." : "Erstellt mit Docusaurus."
+      }`,
     },
     prism: {
       theme: prismThemes.github,

@@ -1,0 +1,71 @@
+---
+sidebar_position: 2
+---
+
+# Gerät anlegen
+
+Um ein neues Gerät anzulegen, nutze entweder den `+`-Button oder `Gerät hinzufügen`.
+
+![Menüpunkt Gerät anlegen](/img/screenshots/de/geraet-anlegen-menue.webp)
+
+## Schritt 1: Allgemeine Informationen
+
+Hier werden allgemeine Informationen wie Name, Beschreibung, Art des Standorts sowie Tags angegeben.
+
+![Gerät anlegen, Schritt 1](/img/screenshots/de/geraet-anlegen-schritt-1.webp)
+
+## Schritt 2: Standort
+
+Hier wird der genaue Standort eingegeben. Optional kann eine Höhe über Grund hinterlegt werden, aus der automatisch die Höhe über dem Meeresspiegel abgeleitet wird.
+
+![Gerät anlegen, Schritt 2](/img/screenshots/de/geraet-anlegen-schritt-2.webp)
+
+## Schritt 3: Geräteauswahl
+
+In der Geräteauswahl wird die Hardware-Konfiguration hinterlegt. Es kann entweder ein vorkonfiguriertes oder ein selbst konfiguriertes Gerät ausgewählt werden. Für dieses Beispiel wählen wir die letzte Option (`custom`):
+
+![Gerät anlegen, Schritt 3](/img/screenshots/de/geraet-anlegen-schritt-3.webp)
+
+## Schritt 4: Sensorauswahl
+
+Gib an, welche Sensoren dein Gerät hat. Unter `Schema` kannst du entweder eine Schema-Datei auswählen oder aus einer Liste von Schemata wählen, die von anderen Nutzer:innen erstellt und veröffentlicht wurden.
+
+![Gerät anlegen, Schritt 4: Schema](/img/screenshots/de/geraet-anlegen-schritt-4-schema.webp)
+
+In diesem Beispiel fügen wir manuell einen Temperatursensor hinzu. Unter `Phänomen` schlägt die openSenseMap ein passendes Phänomen vor, das gemessen werden soll, und ergänzt die Einheit (lässt sich anpassen).
+
+![Gerät anlegen, Schritt 4: Sensor manuell eingeben](/img/screenshots/de/geraet-anlegen-schritt-4-manuell.webp)
+
+Ein Klick auf `Sensor hinzufügen` fügt den Sensor hinzu:
+
+![Gerät anlegen, Schritt 4: Sensor hinzugefügt](/img/screenshots/de/geraet-anlegen-schritt-4-hinzugefuegt.webp)
+
+## Schritt 5: MQTT und TTN (fortgeschritten)
+
+Wenn dein Gerät per MQTT oder TTN (The Things Network) Daten an die openSenseMap senden soll, kannst du das hier konfigurieren.
+
+![Gerät anlegen, Schritt 5: MQTT und TTN](/img/screenshots/de/geraet-anlegen-schritt-5-mqtt-ttn.webp)
+
+## Schritt 6: Zusammenfassung
+
+Mit einem Klick auf `Abschließen` wird das Gerät erstellt.
+
+![Gerät anlegen, Schritt 6: Zusammenfassung](/img/screenshots/de/geraet-anlegen-schritt-6-zusammenfassung.webp)
+
+## Nach dem Anlegen
+
+Nach dem erfolgreichen Erstellen wirst du auf deine `Geräte`-Seite weitergeleitet und siehst dein neues Gerät ganz oben in der Liste:
+
+![Geräteliste mit neuem Gerät](/img/screenshots/de/geraeteliste-neues-geraet.webp)
+
+:::info[Wichtig für senseBox-Nutzer:innen]
+
+Den Arduino-Sketch, der auf die angelegte senseBox übertragen werden muss, findest du in den [Geräteeinstellungen](./geraeteeinstellungen#skript).
+
+:::
+
+Über das `Aktionen`-Menü kannst du direkt zu deinem neuen Gerät auf der openSenseMap springen:
+
+![Geräteaktion: Auf Karte anzeigen](/img/screenshots/de/geraet-aktionen-menue.webp)
+
+![Gerät auf der Karte](/img/screenshots/de/geraet-auf-karte.webp)

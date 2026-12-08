@@ -1,0 +1,71 @@
+---
+sidebar_position: 2
+---
+
+# Create a new device
+
+Create a new device with the `+` button or with `Add Device`.
+
+![Create new device menu](/img/screenshots/en/add-device-menu.webp)
+
+## Step 1: General information
+
+Enter general information here, such as the name, description, type of location and tags.
+
+![Add device, step 1](/img/screenshots/en/add-device-step-1.webp)
+
+## Step 2: Location
+
+Enter the exact location here. You can optionally add the height above ground; the height above sea level is then calculated from it automatically.
+
+![Add device, step 2](/img/screenshots/en/add-device-step-2.webp)
+
+## Step 3: Device selection
+
+In the device selection, you set the hardware configuration. You can choose either a preconfigured device or a custom-configured one. For this example, we choose the last option (`custom`):
+
+![Add device, step 3](/img/screenshots/en/add-device-step-3.webp)
+
+## Step 4: Sensor selection
+
+Specify which sensors your device has. Under `Schema`, you can either select a schema file or choose from a list of schemas that other users have created and published.
+
+![Add device, step 4: schema](/img/screenshots/en/add-device-step-4-schema.webp)
+
+In this example, we add a temperature sensor manually. Under `Phenomenon`, openSenseMap suggests a matching phenomenon to measure and fills in the unit, which you can change.
+
+![Add device, step 4: enter sensor manually](/img/screenshots/en/add-device-step-4-manual.webp)
+
+Click `Add Sensor` to add the sensor:
+
+![Add device, step 4: sensor added](/img/screenshots/en/add-device-step-4-added.webp)
+
+## Step 5: MQTT and TTN (advanced)
+
+If your device sends data to openSenseMap via MQTT or TTN (The Things Network), you can configure that here.
+
+![Add device, step 5: MQTT and TTN](/img/screenshots/en/add-device-step-5-mqtt-ttn.webp)
+
+## Step 6: Summary
+
+Click `Complete` to create the device.
+
+![Add device, step 6: summary](/img/screenshots/en/add-device-step-6-summary.webp)
+
+## After creating the device
+
+Once the device has been created, you are taken to your `Devices` page, where your new device appears at the top of the list:
+
+![Device list with the new device](/img/screenshots/en/device-list-new-device.webp)
+
+:::info[Important for senseBox users]
+
+You can get the Arduino sketch that needs to be uploaded to your new senseBox from the [device settings](./geraeteeinstellungen#script).
+
+:::
+
+Use the `Actions` menu to jump to your device on the map:
+
+![Device action: show on map](/img/screenshots/en/device-actions-menu.webp)
+
+![Device on the map](/img/screenshots/en/device-on-map.webp)
