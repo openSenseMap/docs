@@ -1,0 +1,65 @@
+.heroBanner {
+  padding: 5rem 0;
+  text-align: center;
+  background: linear-gradient(
+    135deg,
+    rgba(7, 120, 188, 0.08) 0%,
+    rgba(78, 175, 71, 0.08) 100%
+  );
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 2.5rem 1rem;
+  }
+}
+
+.heroLogo {
+  width: 140px;
+  height: 140px;
+  margin-bottom: 1.5rem;
+}
+
+.heroTitle {
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.open {
+  color: var(--osem-blue);
+}
+
+.senseMap {
+  color: var(--osem-green);
+}
+
+[data-theme='dark'] .open {
+  color: var(--ifm-color-primary);
+}
+
+.heroSubtitle {
+  font-size: 1.25rem;
+  max-width: 640px;
+  margin: 0 auto 2rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.buttonGreen {
+  background-color: var(--osem-green);
+  border-color: var(--osem-green);
+  color: #fff;
+}
+
+.buttonGreen:hover {
+  background-color: #45a03f;
+  border-color: #45a03f;
+  color: #fff;
+}
