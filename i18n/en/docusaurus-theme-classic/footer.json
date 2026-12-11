@@ -13,7 +13,7 @@
   },
   "link.item.label.Einführung": {
     "message": "Introduction",
-    "description": "The label of footer link with label=Einführung linking to /docs/intro"
+    "description": "The label of footer link with label=Einführung linking to /docs/docs/intro"
   },
   "link.item.label.Karte": {
     "message": "Map",
