@@ -47,7 +47,22 @@ const config: Config = {
           editUrl: "https://github.com/openSenseMap/docs/tree/main/",
           editLocalizedFiles: true,
         },
-        blog: false,
+        blog: {
+          showReadingTime: true,
+          blogTitle: "Blog",
+          blogDescription: isEnglish
+            ? "News and updates about the openSenseMap"
+            : "Neuigkeiten und Updates rund um die openSenseMap",
+          feedOptions: {
+            type: ["rss", "atom"],
+            xslt: true,
+          },
+          editUrl: "https://github.com/openSenseMap/docs/tree/main/",
+          editLocalizedFiles: true,
+          onInlineTags: "warn",
+          onInlineAuthors: "warn",
+          onUntruncatedBlogPosts: "warn",
+        },
         theme: {
           customCss: "./src/css/custom.css",
         },
@@ -72,6 +87,7 @@ const config: Config = {
           position: "left",
           label: "Docs",
         },
+        { to: "/blog", label: "Blog", position: "left" },
         {
           href: "https://opensensemap.org",
           label: "openSenseMap",
@@ -98,6 +114,10 @@ const config: Config = {
               label: "Einführung",
               // Full path incl. locale: "/docs/..." would be mistaken for the baseUrl
               to: `${baseUrl}${isEnglish ? "en/" : ""}docs/intro`,
+            },
+            {
+              label: "Blog",
+              to: "/blog",
             },
           ],
         },

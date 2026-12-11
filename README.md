@@ -43,3 +43,12 @@ npm run start -- --locale en
 ```
 
 After adding new `<Translate>` strings or navbar/footer items, run `npm run write-translations -- --locale en` and translate the new entries.
+
+### Creating English pages for new German pages and blog posts
+
+```bash
+npm run create-en -- --dry-run   # show what would be created
+npm run create-en
+```
+
+Copies every German page (`docs/`) and blog post (`blog/`) that has no English version yet into `i18n/en/docusaurus-plugin-content-docs/current/` or `i18n/en/docusaurus-plugin-content-blog/`, with a `TODO: translate` comment at the top. Translate the text and remove the comment. Existing English pages are never changed. The script also lists English pages without a German page, German pages changed after their English page, and pages still marked as untranslated.
