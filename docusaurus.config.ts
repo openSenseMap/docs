@@ -89,6 +89,11 @@ const config: Config = {
         },
         { to: "/blog", label: "Blog", position: "left" },
         {
+          to: "https://opensensemap.org/docs/",
+          label: "API",
+          position: "left",
+        },
+        {
           href: "https://opensensemap.org",
           label: "openSenseMap",
           position: "right",
